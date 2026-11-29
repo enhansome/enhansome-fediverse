@@ -43,7 +43,7 @@
             "open_issues": 228,
             "owner": "matrix-org",
             "repo": "dendrite",
-            "stars": 5613,
+            "stars": 5612,
             "topics": [
               "dendrite",
               "golang",
@@ -88,7 +88,7 @@
             "id": 155072281,
             "language": "Go",
             "license": "AGPL-3.0",
-            "last_commit": "2026-10-21T15:50:04Z",
+            "last_commit": "2026-11-29T03:59:56Z",
             "open_issues": 19,
             "owner": "yukimochi",
             "repo": "Activity-Relay",
@@ -311,7 +311,7 @@
             "id": 2722709,
             "language": "PHP",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-28T10:38:07Z",
+            "last_commit": "2026-11-29T10:11:29Z",
             "open_issues": 1338,
             "owner": "friendica",
             "repo": "friendica",
@@ -341,7 +341,7 @@
             "id": 2722709,
             "language": "PHP",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-28T10:38:07Z",
+            "last_commit": "2026-11-29T10:11:29Z",
             "open_issues": 1338,
             "owner": "friendica",
             "repo": "friendica",
@@ -375,7 +375,7 @@
             "open_issues": 9,
             "owner": "pubsubhubbub",
             "repo": "PubSubHubbub",
-            "stars": 621,
+            "stars": 622,
             "topics": []
           },
           "first_seen": "2026-08-28T15:37:37.202Z"
@@ -441,7 +441,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T12:14:08.281Z",
+    "last_updated": "2026-11-29T12:27:52.965Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated, collaborative list of awesome Fediverse resources",
